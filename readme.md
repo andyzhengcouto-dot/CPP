@@ -8,8 +8,10 @@ Current updates:
 -   DMOJ problems update! -All projects updated and if outdated, moved to unlisted in the not updated section. If you want to use them they are allowed to be copied!
 - ASCII addition.(Search up ASCII to use it). My_char is for characters and Char_num is for numbers!
 Latest Update: September 11 2026 6:20PM
+
 - Check small additions for the update.
-Small Additions: 
+Small Additions:
+
 - Square root and Power UPDATE!!!
 - UNICODE UPDATE!!!. You can edit it however you want.
 
