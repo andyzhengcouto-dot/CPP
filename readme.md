@@ -7,7 +7,8 @@ Current updates:
 -   Fundamentals Update pt.2! -Updated outputs and inputs for ALL projects! May 7 6:30 PM
 -   DMOJ problems update! -All projects updated and if outdated, moved to unlisted in the not updated section. If you want to use them they are allowed to be copied!
 - ASCII addition.(Search up ASCII to use it). My_char is for characters and Char_num is for numbers!
-Latest Update: September 11 2026 6:20PM
+Latest Update: November 27 2026 6:05 PM
+- Major Update. A bunch of new coding material and so much more!
 
 - Check small additions for the update.
 Small Additions:
